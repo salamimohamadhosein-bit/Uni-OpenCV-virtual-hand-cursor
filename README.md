@@ -1,4 +1,4 @@
-
+﻿
 ````markdown
 # 🖐 Virtual Hand Mouse (کنترل موس با دست)
 
@@ -95,7 +95,7 @@ pyinstaller --onefile --noconsole --add-data "C:/Path/To/Python/Lib/site-package
 
 ## 👤 نویسنده
 
-پروژه توسط \zahir.fakhar@gmail.com ساخته شده است — قابل استفاده برای پروژه‌های دانشگاهی، تمرینی و یادگیری بینایی ماشین.
+پروژه توسط \Salami.mohamadhosein@gmail.com ساخته شده است — قابل استفاده برای پروژه‌های دانشگاهی، تمرینی و یادگیری بینایی ماشین.
 
 ---
 
@@ -104,4 +104,5 @@ pyinstaller --onefile --noconsole --add-data "C:/Path/To/Python/Lib/site-package
 استفاده از کد آزاد است برای اهداف آموزشی و غیرتجاری.
 
 ```
+
 
